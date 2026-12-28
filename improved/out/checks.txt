@@ -1,0 +1,53 @@
+# Checks on made-up files (the code never ran on the authors' data). Each line: where, check, result, the pair or detail.
+seed 1	recovery of planted cell effects within 3 SE	passed	hh 0.1966 vs 0.2
+seed 1	WO equals an independent sum of z-scores	passed	max diff 8.88e-16, n 345 vs 345
+seed 1	IT split at the sector-year median	passed	0 sector-years off
+seed 1	WO split at the sector median over firms	passed	0 firms off
+seed 1	one row per firm and year	passed	0 duplicated firm-years
+seed 1	sample flow adds up to the rows used	passed	last step 2184, rows used 2184
+seed 2	recovery of planted cell effects within 3 SE	passed	hh 0.2452 vs 0.2
+seed 2	WO equals an independent sum of z-scores	passed	max diff 4.44e-16, n 345 vs 345
+seed 2	IT split at the sector-year median	passed	0 sector-years off
+seed 2	WO split at the sector median over firms	passed	0 firms off
+seed 2	one row per firm and year	passed	0 duplicated firm-years
+seed 2	sample flow adds up to the rows used	passed	last step 2207, rows used 2207
+seed 3	recovery of planted cell effects within 3 SE	passed	hh 0.1805 vs 0.2
+seed 3	WO equals an independent sum of z-scores	passed	max diff 8.88e-16, n 345 vs 345
+seed 3	IT split at the sector-year median	passed	0 sector-years off
+seed 3	WO split at the sector median over firms	passed	0 firms off
+seed 3	one row per firm and year	passed	0 duplicated firm-years
+seed 3	sample flow adds up to the rows used	passed	last step 2108, rows used 2108
+switch	output_var=value_added runs	passed	hh 0.1966, n 2184
+switch	output_var=output runs	passed	hh 0.1992, n 2249
+switch	labor_var=employment runs	passed	hh 0.1966, n 2184
+switch	labor_var=labor_expense runs	passed	hh 0.2290, n 2184
+switch	capital_var=nonit runs	passed	hh 0.1966, n 2184
+switch	capital_var=total runs	passed	hh 0.1965, n 2184
+switch	split_group=sector_year runs	passed	hh 0.1966, n 2184
+switch	split_group=sector runs	passed	hh 0.1383, n 2184
+switch	split_group=all runs	passed	hh 0.1567, n 2184
+switch	tie_rule=above runs	passed	hh 0.1966, n 2184
+switch	tie_rule=at_or_above runs	passed	hh 0.1827, n 2184
+switch	it_measure=level runs	passed	hh 0.1966, n 2184
+switch	it_measure=per_employee runs	passed	hh 0.1398, n 2184
+switch	standardize_sample=survey runs	passed	hh 0.1966, n 2184
+switch	standardize_sample=regression runs	passed	hh 0.1966, n 2184
+switch	wo_missing=complete runs	passed	hh 0.1966, n 2184
+switch	wo_missing=available runs	passed	hh 0.1966, n 2184
+switch	se_type=classical runs	passed	hh 0.1966, n 2184
+switch	se_type=hc1 runs	passed	hh 0.1966, n 2184
+switch	se_type=cluster_firm runs	passed	hh 0.1966, n 2184
+switch	median_population=kept runs	passed	hh 0.1966, n 2184
+switch	median_population=survey runs	passed	hh 0.1966, n 2184
+ols	D_hh and its classical SE equal statsmodels	passed	max diff 1.2e-14
+ols	D_hh and its hc1 SE equal statsmodels	passed	max diff 1.2e-14
+ols	D_hh and its cluster_firm SE equal statsmodels	passed	max diff 1.2e-14
+stop	missing deflator stops	passed	clear stop
+stop	missing inputs folder stops	passed	clear stop
+stop	zero value added counts as missing	passed	rows 2183 vs 2184
+planted	P1 merge on firm only is caught	passed	failed: recovery of planted cell effects within 3 SE; one row per firm and year
+planted	P2 split at the overall median is caught	passed	failed: IT split at the sector-year median; WO split at the sector median over firms
+planted	P3 raw items summed is caught	passed	failed: WO equals an independent sum of z-scores
+planted	P4 cells swapped (high-high read as high IT-low WO) is caught	passed	failed: recovery of planted cell effects within 3 SE; WO split at the sector median over firms
+planted	P5 silent drop is caught	passed	failed: sample flow adds up to the rows used
+planted	P6 WO split pooled over sectors is caught	passed	failed: WO split at the sector median over firms

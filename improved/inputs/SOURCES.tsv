@@ -1,0 +1,4 @@
+file	public address	date	sha256
+survey.csv	none: the authors' survey of senior human resource managers, 1995 and 1996, held by the authors; not public	2026-12-28	none
+cii.csv	none: Computer Intelligence Infocorp installation database, 1987-1994, commercial; not public	2026-12-28	none
+compustat.csv	none: Standard and Poor's Compustat, licensed (WRDS); variables built by the procedures of Hall (1990) and Brynjolfsson and Hitt (1997)	2026-12-28	none

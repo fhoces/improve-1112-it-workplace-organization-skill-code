@@ -1,0 +1,15 @@
+switch	value	options	where in the paper
+output_var	"value_added"	["value_added", "output"]	p. 22 'value-added and the various inputs'; p. 27 equation log(Output); Table 2 names log(Output) LOUTPUT and log(Value Added) LVA
+labor_var	"employment"	["employment", "labor_expense"]	p. 27 'labor'; not stated which. Table 2 names log(Labor Expense) LLABOR and log(Employment) LEMPLOY
+capital_var	"nonit"	["nonit", "total"]	p. 27 'capital'; Table 2 lists non-IT capital
+split_group	"sector_year"	["sector_year", "sector", "all"]	p. 27 'relative to its industry competitors'; p. 29 'split at the median firm'
+tie_rule	"above"	["above", "at_or_above"]	Table 9 notes 'unbalanced due to ties and discrete scales'
+it_measure	"level"	["level", "per_employee"]	Table 9 'As measured by ITCAP'; p. 27 'IT intensity'
+standardize_sample	"survey"	["survey", "regression"]	Table 3 note 'summing standardized values'
+wo_missing	"complete"	["complete", "available"]	Table 3; not stated
+se_type	"classical"	["classical", "hc1", "cluster_firm"]	not stated
+years	[1987, 1994]	""	p. 18 'IT capital levels and mix over the 1987-1994 time period'
+it_deflator_file	null	""	not stated; needed only when capital_var=total or split_group is not sector_year
+median_population	"kept"	["kept", "survey"]	not stated
+wo_items	["SMTEA", "QUALC", "TEAMB", "PROTE", "PACE", "METH"]	""	Table 3, WO formula
+panels	[["9A", "IT", "SKILL"], ["9B", "SKILL", "WO"], ["9C", "IT", "WO"]]	""	Table 9: row variable first, column variable second
