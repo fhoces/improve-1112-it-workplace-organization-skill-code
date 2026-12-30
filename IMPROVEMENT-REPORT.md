@@ -5,8 +5,8 @@
 | Study | Information Technology, Workplace Organization, and the Demand for Skilled Labor: Firm-Level Evidence |
 | Authors | Timothy F. Bresnahan, Erik Brynjolfsson and Lorin M. Hitt, 1999 (published in the Quarterly Journal of Economics, 2002) |
 | Version used | NBER Working Paper 7136, May 1999, https://www.nber.org/papers/w7136 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper for the main table; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper for the main table; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.56 dollars at API list prices: 2.30 for the searches, the code and its checks and 2.26 for the second check and this repository |
